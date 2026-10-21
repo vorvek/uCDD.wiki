@@ -19,7 +19,7 @@ Columns:
 | Abyss of Pandemonium | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Action Soccer | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Air Power: Battle in the Skies | Yes | Yes | Not used | 0.9.4-a3 |  |
-| Alien Logic: A Skyrealms of Jorune Adventure | Yes | Yes | – | 0.9.4-a2 or earlier | CD pauses match the native control |
+| Alien Logic: A Skyrealms of Jorune Adventure | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Alien Terminator | Yes | Yes | – | 0.9.4-a3 |  |
 | Alien Trilogy | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Alien Virus | Yes | Yes | Yes | 0.9.4-a3 |  |
@@ -123,7 +123,7 @@ Columns:
 | Lollypop | Yes | None in game | Not used | 0.9.4-a3 |  |
 | Loom | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Lost in Time | Yes | Yes | – | 0.9.4-a2 or earlier |  |
-| MadSpace: To Hell and Beyond | Yes | Yes | – | 0.9.4-a2 or earlier | no CD music in flight, also without uCDD |
+| MadSpace: To Hell and Beyond | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Magic Carpet 2: The Netherworlds | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Malice for Quake | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Man of War | Yes | Yes | Yes | 0.9.4-a3 |  |
@@ -154,7 +154,7 @@ Columns:
 | Operation Body Count | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Oscar | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Overlord Maniac Car | Yes | Yes | Not used | 0.9.4-a3 |  |
-| Power F1 | Yes | Yes | Yes | 0.9.4-a2 or earlier | CD music in menus; the race pauses it, also without uCDD |
+| Power F1 | Yes | Yes | Yes | 0.9.4-a2 or earlier |  |
 | Pray for Death | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Pro Pinball: The Web | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Pro Pinball: Timeshock! | Yes | Yes | – | 0.9.4-a2 or earlier |  |
