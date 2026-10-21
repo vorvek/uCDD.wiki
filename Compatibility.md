@@ -106,7 +106,7 @@ Columns:
 | Heimdall 2 | Yes | None in game | Yes | 0.9.4-a3 |  |
 | Heroes of Might and Magic II: The Succession Wars | Yes | Yes | – | 0.9.4-a2 or earlier | DOS base game from Deluxe Edition |
 | Hexen: Beyond Heretic | Yes | Yes | Yes | 0.9.4-a2 or earlier |  |
-| Hound of the Baskervilles | Yes | Yes | Yes | 0.9.4-a3 |  |
+| Hound of the Baskervilles | Yes | Yes | Yes | 0.9.4-a3 | The game detects only a serial mouse. Use a serial mouse with CTMOUSE; with a PS/2 mouse, use the arrow keys and the keypad. |
 | Hyper 3-D Pinball | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Ignition | Yes | Yes | Not used | 0.9.4-a2 or earlier |  |
 | Inca II: Wiracocha | Yes | Yes | Yes | 0.9.4-a3 |  |
