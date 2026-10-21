@@ -296,4 +296,4 @@ These games (supposedly) have Red Book audio, but they are not confirmed to work
 | Tornado: Operation Desert Storm | Runs with game sound. The game does not ask for CD audio in the tests. |
 | Trash It | CD audio stops after the menus. |
 | Wolf | Runs with game sound and mouse. The tests did not reach gameplay. |
-| Worms | Not tested yet. |
+| Worms | The 1995 CD is not tested. It should work: Worms United, which includes this game, works. |
