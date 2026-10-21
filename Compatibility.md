@@ -271,7 +271,7 @@ These games have Red Book audio, but they are not confirmed to work with μCDD. 
 | Defcon 5 | Black screen at the start. |
 | Future Dimension | CD audio works. The tests did not see game sound in the level. |
 | Hardball 4 | Runs with game sound and mouse. The tests did not see CD audio. |
-| Igor: Objective Uikokahonia | In 86Box, the mouse and the sound stop after some time, also without uCDD. |
+| Igor: Objective Uikokahonia | Spanish CD version: CD audio and sound effects work, but the mouse does not work with uCDD. |
 | Jutland | The first logo does not advance. |
 | Lands of Lore: Guardians of Destiny | Not tested yet. |
 | Microcosm | Does not start, also without uCDD. |
