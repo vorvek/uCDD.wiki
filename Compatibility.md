@@ -175,7 +175,7 @@ Columns:
 | Realms of Arkania: Blade of Destiny | Yes | Yes | – | 0.9.4-a2 or earlier | German CD edition |
 | Realms of Arkania: Star Trail | Yes | Yes | – | 0.9.4-a2 or earlier | German CD edition |
 | Redneck Rampage | Yes | Yes | Not seen | 0.9.4-a2 or earlier |  |
-| Redneck Rampage Rides Again | Yes | Yes | Not used | 0.9.4-a3 | no CD music in levels, also without uCDD |
+| Redneck Rampage Rides Again | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Return to Zork | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Revolution X | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Ring Cycle | Yes | Yes | Yes | 0.9.4-a3 |  |
