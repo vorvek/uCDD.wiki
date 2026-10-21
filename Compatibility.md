@@ -265,9 +265,9 @@ Columns:
 
 **`-vcpi` games:** These games use the Phar Lap TNT extender, which does not start under the μCDD DPMI host. With `UCDD -install -vcpi`, TNT uses VCPI and μCDD still mixes the CD audio with the game sound.
 
-## Not confirmed (26)
+## Not working or untested (26)
 
-These games have Red Book audio, but they are not confirmed to work with μCDD mostly due to automated tests being unable to either run the games or reach a point where it can be confirmed that the games work with Redbook audio, SFX and a mouse where relevant. The note gives the known state.
+These games (supposedly) have Red Book audio, but they are not confirmed to work with μCDD mostly due to automated tests being unable to either run the games or reach a point where it can be confirmed that they are working properly. Check the notes.
 
 | Game | Notes |
 |---|---|
