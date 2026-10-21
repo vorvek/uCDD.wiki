@@ -7,7 +7,7 @@ Columns:
 - **CD audio**, **Sound effects**, **Mouse**: Yes = works. None in game = the game has no digital sound. Not used = the game does not use a mouse. Not seen = the tests did not reach a part of the game that uses it. – = not recorded for this game.
 - **Since**: the first μCDD version where the game was tested and works.
 
-## Working games (242)
+## Working games (249)
 
 | Game | CD audio | Sound effects | Mouse | Since | Notes |
 |---|---|---|---|---|---|
@@ -90,6 +90,7 @@ Columns:
 | FIFA International Soccer | Yes | Yes | Not used | 0.9.4-a3 | Install with `UCDD -install -vcpi`. |
 | Fight'N'Jokes | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Firestorm: Thunderhawk 2 | Yes | Yes | Not used | 0.9.4-a3 |  |
+| Future Dimension | Yes | Yes | – | 0.9.4-a5 |  |
 | Future Wars | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | FX Fighter | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Gender Wars | Yes | Yes | Yes | 0.9.4-a3 |  |
@@ -109,6 +110,7 @@ Columns:
 | Hound of the Baskervilles | Yes | Yes | Yes | 0.9.4-a3 | The game detects only a serial mouse. Use a serial mouse with CTMOUSE; with a PS/2 mouse, use the arrow keys and the keypad. |
 | Hyper 3-D Pinball | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Ignition | Yes | Yes | Not used | 0.9.4-a2 or earlier |  |
+| Igor: Objective Uikokahonia | Yes | Yes | Yes | 0.9.4-a5 | Spanish CD version. In 86Box, set 16 MB of RAM: with 128 MB the game can stop, also without uCDD. |
 | Inca II: Wiracocha | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Incredible Hulk: The Pantheon Saga | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Inferno | Yes | Yes | – | 0.9.4-a2 or earlier |  |
@@ -136,6 +138,7 @@ Columns:
 | Micro Machines 2 | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Mission Pom-Baer | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Mortal Kombat 3 | Yes | Yes | – | 0.9.4-a2 or earlier |  |
+| Mortal Kombat Trilogy | Yes | Yes | Not used | 0.9.4-a5 |  |
 | Mr. Tomato | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Murder Makes Strange Deadfellows | Yes | Yes | Yes | 0.9.4-a3 |  |
 | My Friend Koo | Yes | Yes | Not used | 0.9.4-a3 |  |
@@ -155,6 +158,7 @@ Columns:
 | Oscar | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Overlord Maniac Car | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Power F1 | Yes | Yes | Yes | 0.9.4-a2 or earlier |  |
+| PowerSlave | Yes | Yes | – | 0.9.4-a5 |  |
 | Pray for Death | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Pro Pinball: The Web | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Pro Pinball: Timeshock! | Yes | Yes | – | 0.9.4-a2 or earlier |  |
@@ -189,6 +193,8 @@ Columns:
 | Screamer | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Screamer 2 | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Screamer Rally | Yes | Yes | – | 0.9.4-a2 or earlier |  |
+| Sensible World of Soccer | Yes | Yes | Not used | 0.9.4-a5 |  |
+| Sensible World of Soccer 96/97 | Yes | Yes | Not used | 0.9.4-a5 |  |
 | Shadow Warrior | Yes | Yes | Yes | 0.9.4-a2 or earlier |  |
 | ShadowCaster | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Shattered Steel | Yes | Yes | – | 0.9.4-a2 or earlier | DOS 1.14 |
@@ -244,7 +250,8 @@ Columns:
 | William Shatner's TekWar | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Wingstar | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Wipeout | Yes | Yes | Not used | 0.9.4-a2 or earlier |  |
-| World of Aden: Thunderscape | Yes | Yes | Yes | 0.9.4-a3 | do not move the mouse or push keys during the SSI logo |
+| Witchaven | Yes | Yes | Yes | 0.9.4-a5 |  |
+| World of Aden: Thunderscape | Yes | Yes | Yes | 0.9.4-a3 |  |
 | World Rally Fever: Born on the Road | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Worms United | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | WWF in Your House | Yes | Yes | Not used | 0.9.4-a3 |  |
@@ -258,7 +265,7 @@ Columns:
 
 **`-vcpi` games:** These games use the Phar Lap TNT extender, which does not start under the μCDD DPMI host. With `UCDD -install -vcpi`, TNT uses VCPI and μCDD still mixes the CD audio with the game sound.
 
-## Not confirmed (33)
+## Not confirmed (26)
 
 These games have Red Book audio, but they are not confirmed to work with μCDD mostly due to automated tests being unable to either run the games or reach a point where it can be confirmed that the games work with Redbook audio, SFX and a mouse where relevant. The note gives the known state.
 
@@ -269,31 +276,24 @@ These games have Red Book audio, but they are not confirmed to work with μCDD m
 | Command & Conquer: The Covert Operations | Runs with game sound and mouse. The tests did not see CD audio. |
 | Crusade | Runs with game sound and mouse. The tests did not see CD audio. |
 | Defcon 5 | Black screen at the start. |
-| Future Dimension | CD audio works. The tests did not see game sound in the level. |
 | Hardball 4 | Runs with game sound and mouse. The tests did not see CD audio. |
-| Igor: Objective Uikokahonia | Spanish CD version: CD audio and sound effects work, but the mouse does not work with uCDD. |
 | Jutland | The first logo does not advance. |
 | Lands of Lore: Guardians of Destiny | Not tested yet. |
 | Microcosm | Does not start, also without uCDD. |
-| Mortal Kombat Trilogy | Not tested yet. |
 | My Love: Chaos Daejak-jeon | The game does not ask for CD audio in the tests. |
 | Panic Soldier | Runs. The game does not ask for CD audio in the tests. |
 | Pinball Dreams Deluxe | Not tested yet. |
 | Pinball Illusions | pMAX error at the start. |
 | Pinball Prelude | Runs. CD audio not seen in the tests, also without uCDD. |
 | Pinball World | Runs. The game does not ask for CD audio in the tests. |
-| PowerSlave | Not tested yet. |
 | Queen: The eYe | No CD audio seen, also without uCDD. |
-| Sensible World of Soccer | CD audio in the menus. The tests did not reach a match. |
-| Sensible World of Soccer 96/97 | CD audio in the menus. The tests did not reach a match. |
 | Shellshock | DOS/4GW exception after the opening video. |
 | SilverLoad | Black screen after the intro, also without uCDD. |
 | Star Wars: TIE Fighter | Not tested yet. |
 | TFX | Runs. CD audio not seen, also without uCDD. |
-| The 7th Guest | Not tested yet (several discs). |
-| The Big Red Adventure | Not tested yet. |
+| The 7th Guest | With uCDD, a JemmEx exception at the start. It works without uCDD. |
+| The Big Red Adventure | With uCDD, the CD audio crackles in play and the mouse cursor shows as random pixels. |
 | Tornado: Operation Desert Storm | Runs with game sound. The game does not ask for CD audio in the tests. |
 | Trash It | CD audio stops after the menus. |
-| Witchaven | Runs with game sound and mouse. The game does not ask for CD audio in the tests. |
 | Wolf | Runs with game sound and mouse. The tests did not reach gameplay. |
 | Worms | Not tested yet. |
