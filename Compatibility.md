@@ -260,7 +260,7 @@ Columns:
 
 ## Not confirmed (33)
 
-These games have Red Book audio, but they are not confirmed to work with μCDD. The note gives the known state.
+These games have Red Book audio, but they are not confirmed to work with μCDD mostly due to automated tests being unable to either run the games or reach a point where it can be confirmed that the games work with Redbook audio, SFX and a mouse where relevant. The note gives the known state.
 
 | Game | Notes |
 |---|---|
