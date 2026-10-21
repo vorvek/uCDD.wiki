@@ -34,7 +34,7 @@ Columns:
 | Assault Rigs | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Australian Rugby League | Yes | Yes | Yes | 0.9.4-a3 |  |
 | B.A.T. II | Yes | None in game | Not used | 0.9.4-a3 |  |
-| B.I.G. | Yes | Yes | Not seen | 0.9.4-a3 |  |
+| B.I.G. | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Barbarian | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Batman Forever: The Arcade Game | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Battle Arena Toshinden | Yes | Yes | – | 0.9.4-a2 or earlier |  |
