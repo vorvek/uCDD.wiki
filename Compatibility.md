@@ -28,7 +28,7 @@ Columns:
 | Alone in the Dark 3 | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Alpha Storm | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Amazing Learning Games with Rayman | Yes | Yes | – | 0.9.4-a2 or earlier |  |
-| An Elder Scrolls Legend: Battlespire | Yes | Yes | – | 0.9.4-a2 or earlier |  |
+| An Elder Scrolls Legend: Battlespire | Yes | Yes | Yes | 0.9.4-a2 or earlier |  |
 | Angst: Rahz's Revenge | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Archimedean Dynasty | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Assault Rigs | Yes | Yes | Not used | 0.9.4-a3 |  |
