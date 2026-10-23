@@ -7,7 +7,7 @@ Columns:
 - **CD audio**, **Sound effects**, **Mouse**: Yes = works. None in game = the game has no digital sound. Not used = the game does not use a mouse. Not seen = the tests did not reach a part of the game that uses it. – = not recorded for this game.
 - **Since**: the first μCDD version where the game was tested and works.
 
-## Working games (249)
+## Working games (243)
 
 | Game | CD audio | Sound effects | Mouse | Since | Notes |
 |---|---|---|---|---|---|
@@ -15,7 +15,6 @@ Columns:
 | 4-4-2 Soccer | Yes | Yes | Yes | 0.9.4-a3 |  |
 | A.D. Cop | Yes | Yes | Yes | 0.9.4-a3 |  |
 | A.R.S.E.N.A.L: Taste the Power | Yes | Yes | Yes | 0.9.4-a3 |  |
-| Absolute Pinball | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Abyss of Pandemonium | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Action Soccer | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Air Power: Battle in the Skies | Yes | Yes | Not used | 0.9.4-a3 |  |
@@ -69,7 +68,6 @@ Columns:
 | Destruction Derby | Yes | Yes | Not used | 0.9.4-a2 or earlier |  |
 | Destruction Derby 2 | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Diggers 2: Extractors | Yes | Yes | – | 0.9.4-a2 or earlier |  |
-| Dominus | Yes | None in game | Yes | 0.9.4-a3 |  |
 | Double Agent | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Drilling Billy | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Dráscula: The Vampire Strikes Back | Yes | Yes | Yes | 0.9.4-a2 or earlier | English edition |
@@ -116,7 +114,6 @@ Columns:
 | Inferno | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Iron Man and X-O Manowar in Heavy Metal | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Jetstrike | Yes | Yes | Not used | 0.9.4-a3 |  |
-| Judge Dredd | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Judge Dredd Pinball | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Jurassic Park | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Legends | Yes | Yes | Yes | 0.9.4-a3 |  |
@@ -125,7 +122,6 @@ Columns:
 | Lollypop | Yes | None in game | Not used | 0.9.4-a3 |  |
 | Loom | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Lost in Time | Yes | Yes | – | 0.9.4-a2 or earlier |  |
-| MadSpace: To Hell and Beyond | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Magic Carpet 2: The Netherworlds | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Malice for Quake | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Man of War | Yes | Yes | Yes | 0.9.4-a3 |  |
@@ -138,7 +134,6 @@ Columns:
 | Micro Machines 2 | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Mission Pom-Baer | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Mortal Kombat 3 | Yes | Yes | – | 0.9.4-a2 or earlier |  |
-| Mortal Kombat Trilogy | Yes | Yes | Not used | 0.9.4-a5 |  |
 | Mr. Tomato | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Murder Makes Strange Deadfellows | Yes | Yes | Yes | 0.9.4-a3 |  |
 | My Friend Koo | Yes | Yes | Not used | 0.9.4-a3 |  |
@@ -166,7 +161,6 @@ Columns:
 | Prototype | Yes | Yes | Not used | 0.9.4-a4 |  |
 | Punky Duck | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Q.A.D: Quintessential Art of Destruction | Yes | Yes | Yes | 0.9.4-a3 |  |
-| Quake | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Quarantine | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Quarantine II: Road Warrior | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | Race Mania | Yes | Yes | Not used | 0.9.4-a3 |  |
@@ -191,8 +185,8 @@ Columns:
 | Sandwarriors | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Savage Warriors | Yes | Yes | Not used | 0.9.4-a4 |  |
 | Screamer | Yes | Yes | – | 0.9.4-a2 or earlier |  |
-| Screamer 2 | Yes | Yes | – | 0.9.4-a2 or earlier |  |
-| Screamer Rally | Yes | Yes | – | 0.9.4-a2 or earlier |  |
+| Screamer 2 | Yes | Yes | – | 0.9.4-a2 or earlier | Needs JEMMEX. |
+| Screamer Rally | Yes | Yes | – | 0.9.4-a2 or earlier | Needs JEMMEX. |
 | Sensible World of Soccer | Yes | Yes | Not used | 0.9.4-a5 |  |
 | Sensible World of Soccer 96/97 | Yes | Yes | Not used | 0.9.4-a5 |  |
 | Shadow Warrior | Yes | Yes | Yes | 0.9.4-a2 or earlier |  |
@@ -217,6 +211,8 @@ Columns:
 | Team F1 | Not seen | None in game | Yes | 0.9.4-a3 |  |
 | Tempest 2000 | Yes | Yes | Not used | 0.9.4-a2 or earlier |  |
 | Test Drive: Off-Road | Yes | Yes | Not used | 0.9.4-a3 |  |
+| The 7th Guest | Yes | Yes | Yes | 0.9.4-a6 |  |
+| The Big Red Adventure | Yes | Yes | Yes | 0.9.4-a6 |  |
 | The Case of the Cautious Condor | Yes | Yes | Yes | 0.9.4-a3 |  |
 | The City of Lost Children | Yes | Yes | Yes | 0.9.4-a2 or earlier |  |
 | The End of the World | Yes | Yes | Yes | 0.9.4-a3 |  |
@@ -224,7 +220,6 @@ Columns:
 | The Horde | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | The Incredible Machine 2 | Yes | Yes | Yes | 0.9.4-a3 |  |
 | The Manhole | Yes | Yes | – | 0.9.4-a2 or earlier |  |
-| The Patrician | Yes | Yes | Yes | 0.9.4-a3 |  |
 | The Secret of Monkey Island | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | The Settlers II: Veni, Vidi, Vici | Yes | Yes | – | 0.9.4-a2 or earlier | DOS Gold Edition 1.51; mission loading is slow |
 | The Soul | Yes | Yes | Not used | 0.9.4-a3 |  |
@@ -246,7 +241,6 @@ Columns:
 | Wargame Construction Set: Age of Rifles 1846-1905 | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Whale's Voyage | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Whale's Voyage II: Die Uebermacht | Yes | Yes | Yes | 0.9.4-a3 |  |
-| WHAM! | Yes | Yes | Not used | 0.9.4-a3 |  |
 | William Shatner's TekWar | Yes | Yes | Yes | 0.9.4-a3 |  |
 | Wingstar | Yes | Yes | Not used | 0.9.4-a3 |  |
 | Wipeout | Yes | Yes | Not used | 0.9.4-a2 or earlier |  |
@@ -265,35 +259,41 @@ Columns:
 
 **`-vcpi` games:** These games use the Phar Lap TNT extender, which does not start under the μCDD DPMI host. With `UCDD -install -vcpi`, TNT uses VCPI and μCDD still mixes the CD audio with the game sound.
 
-## Not working or untested (26)
+## Not working or untested (32)
 
 These games (supposedly) have Red Book audio, but they are not confirmed to work with μCDD mostly due to automated tests being unable to either run the games or reach a point where it can be confirmed that they are working properly. Check the notes.
 
 | Game | Notes |
 |---|---|
+| Absolute Pinball | CD audio and game sound play, but μCDD reports an unsupported sound card access from the table start. |
 | Aegis: Guardian of the Fleet | Black screen at the start. |
 | Command & Conquer: Red Alert: Counterstrike | Runs with game sound and mouse. The tests did not see CD audio. |
 | Command & Conquer: The Covert Operations | Runs with game sound and mouse. The tests did not see CD audio. |
 | Crusade | Runs with game sound and mouse. The tests did not see CD audio. |
 | Defcon 5 | Black screen at the start. |
+| Dominus | Stops with "Unable to InitAsm." under the μCDD DPMI host. |
 | Hardball 4 | Runs with game sound and mouse. The tests did not see CD audio. |
+| Judge Dredd | With 0.9.4-a6, the CD audio starts about 100 seconds late. |
 | Jutland | The first logo does not advance. |
 | Lands of Lore: Guardians of Destiny | Not tested yet. |
+| MadSpace: To Hell and Beyond | With 0.9.4-a6, the game goes back to DOS while New Game loads. |
 | Microcosm | Does not start, also without uCDD. |
+| Mortal Kombat Trilogy | With 0.9.4-a6, the game stopped on a hit sound in 1 of 2 fights. |
 | My Love: Chaos Daejak-jeon | The game does not ask for CD audio in the tests. |
 | Panic Soldier | Runs. The game does not ask for CD audio in the tests. |
 | Pinball Dreams Deluxe | Not tested yet. |
 | Pinball Illusions | pMAX error at the start. |
 | Pinball Prelude | Runs. CD audio not seen in the tests, also without uCDD. |
 | Pinball World | Runs. The game does not ask for CD audio in the tests. |
+| Quake | With μCDD, the game does not accept keys in the tests. |
 | Queen: The eYe | No CD audio seen, also without uCDD. |
 | Shellshock | DOS/4GW exception after the opening video. |
 | SilverLoad | Black screen after the intro, also without uCDD. |
 | Star Wars: TIE Fighter | Not tested yet. |
 | TFX | Runs. CD audio not seen, also without uCDD. |
-| The 7th Guest | With uCDD, a JemmEx exception at the start. It works without uCDD. |
-| The Big Red Adventure | With uCDD, the CD audio crackles in play and the mouse cursor shows as random pixels. |
+| The Patrician | With μCDD, the game stopped in the harbor scene in 1 of 3 tests. |
 | Tornado: Operation Desert Storm | Runs with game sound. The game does not ask for CD audio in the tests. |
 | Trash It | CD audio stops after the menus. |
+| WHAM! | With μCDD, the game goes back to DOS a few seconds after the level starts. |
 | Wolf | Runs with game sound and mouse. The tests did not reach gameplay. |
 | Worms | The 1995 CD is not tested. It should work: Worms United, which includes this game, works. |
