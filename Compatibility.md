@@ -7,7 +7,7 @@ Columns:
 - **CD audio**, **Sound effects**, **Mouse**: Yes = works. None in game = the game has no digital sound. Not used = the game does not use a mouse. Not seen = the tests did not reach a part of the game that uses it. – = not recorded for this game.
 - **Since**: the first μCDD version where the game was tested and works.
 
-## Working games (258)
+## Working games (259)
 
 | Game | CD audio | Sound effects | Mouse | Since | Notes |
 |---|---|---|---|---|---|
@@ -261,6 +261,7 @@ Columns:
 | Wipeout | Yes | Yes | Not used | 0.9.4-a2 or earlier |  |
 | Witchaven | Yes | Yes | Yes | 0.9.4-a5 |  |
 | World of Aden: Thunderscape | Yes | Yes | Yes | 0.9.4-a3 |  |
+| World Rally Fever: Born on the Road | Yes | Yes | – | 0.9.5-a2 |  |
 | Worms United | Yes | Yes | – | 0.9.4-a2 or earlier |  |
 | WWF in Your House | Yes | Yes | Not used | 0.9.4-a3 |  |
 | X-Men: Children of the Atom | Yes | Yes | Not used | 0.9.4-a3 |  |
@@ -278,7 +279,7 @@ Columns:
 
 **`-vcpi` games:** These games use the Phar Lap TNT extender, which does not start under the μCDD DPMI host. With `UCDD -install -vcpi`, TNT uses VCPI and μCDD still mixes the CD audio with the game sound.
 
-## Not working or untested (26)
+## Not working or untested (25)
 
 These games (supposedly) have Red Book audio, but they are not confirmed to work with μCDD mostly due to automated tests being unable to either run the games or reach a point where it can be confirmed that they are working properly. Check the notes.
 
@@ -292,7 +293,7 @@ These games (supposedly) have Red Book audio, but they are not confirmed to work
 | Defcon 5 | Black screen at the start. |
 | Hardball 4 | Runs with game sound and mouse. The tests did not see CD audio. |
 | Jutland | The first logo does not advance. |
-| Lands of Lore: Guardians of Destiny | Not tested yet. |
+| Lands of Lore: Guardians of Destiny | Runs with game sound. The tested disc images have no CD audio tracks. |
 | Microcosm | Does not start, also without uCDD. |
 | My Love: Chaos Daejak-jeon | The game does not ask for CD audio in the tests. |
 | Panic Soldier | Runs. The game does not ask for CD audio in the tests. |
@@ -308,5 +309,4 @@ These games (supposedly) have Red Book audio, but they are not confirmed to work
 | Tornado: Operation Desert Storm | Runs with game sound. The game does not ask for CD audio in the tests. |
 | Trash It | CD audio stops after the menus. |
 | Wolf | Runs with game sound and mouse. The tests did not reach gameplay. |
-| World Rally Fever: Born on the Road | Sometimes crashes; unsure if related to uCDD in the test machine. |
 | Worms | The 1995 CD is not tested. It should work: Worms United, which includes this game, works. |
