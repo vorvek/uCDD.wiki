@@ -7,6 +7,8 @@ Columns:
 - **CD audio**, **Sound effects**, **Mouse**: Yes = works. None in game = the game has no digital sound. Not used = the game does not use a mouse. Not seen = the tests did not reach a part of the game that uses it. – = not recorded for this game.
 - **Since**: the first μCDD version where the game was tested and works.
 
+For the games without CD audio, see [Compatibility without CD audio](Compatibility-without-CD-audio).
+
 ## Working games (259)
 
 | Game | CD audio | Sound effects | Mouse | Since | Notes |
